@@ -3,6 +3,7 @@
 This project contains my HTML practice files.
 
 ## Files
+- media/ (images and other media files)
 - firstform.html
 - songandlyrics.html
 - video.html
@@ -13,4 +14,4 @@ This project contains my HTML practice files.
 - GitHub
 
 ## Author
-Created by **Shanjida Akter Shima**
+Created by **Shanjida Akter Sima**
